@@ -107,7 +107,7 @@ verdict = "✅ الوضع ممتاز" if pct >= 80 else ("🟡 يحتاج متا
 col_hero, col_kpis = st.columns([1.3, 2])
 with col_hero:
     st.markdown(f"""
-    <div class="hero" style="background:{hero_color if False else NAVY_2}; border-top: 6px solid {hero_color};">
+    <div class="hero" style="background:{NAVY_2}; border-top: 6px solid {hero_color};">
         <div class="pct">{pct}%</div>
         <div class="lbl">نسبة إنجاز مرحلة الإسكان (أجهزة شغالة)</div>
         <div style="margin-top:10px; font-weight:700;">{verdict}</div>
