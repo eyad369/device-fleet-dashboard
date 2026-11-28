@@ -4,7 +4,7 @@
 روح على github.com واعمل حساب مجاني.
 
 ## 2) رفع الملفات على GitHub
-- اعمل "New repository" باسم مثلاً: `sekan-dashboard`
+- اعمل "New repository" باسم مثلاً: `device-fleet-dashboard`
 - ارفع فيه الملفين:
   - `app.py`
   - `requirements.txt`
@@ -15,13 +15,13 @@
 
 ## 4) عمل Deploy
 - دوس "New app"
-- اختار الـ repository اللي رفعته (`sekan-dashboard`)
+- اختار الـ repository اللي رفعته (`device-fleet-dashboard`)
 - في خانة "Main file path" اكتب: `app.py`
 - دوس "Deploy"
 
 ## 5) خلاص
 بعد دقيقة أو اتنين هيديك رابط زي:
-`https://sekan-dashboard.streamlit.app`
+`https://device-fleet-dashboard.streamlit.app`
 
 الرابط ده تقدر تبعته لمديرك مباشرة، وأي حد يفتحه هيشوف نفس البيانات المحفوظة.
 
