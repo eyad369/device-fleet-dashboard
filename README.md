@@ -1,4 +1,4 @@
-# Scan Dashboard
+# Device Fleet Dashboard
 
 An Arabic (RTL) web dashboard built with **Streamlit + Plotly** for tracking a fleet of devices: status, efficiency, faults and notes — with fleet-level KPIs at a glance.
 
