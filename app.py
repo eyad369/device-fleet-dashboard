@@ -4,7 +4,7 @@ import plotly.graph_objects as go
 import os
 from datetime import datetime
 
-st.set_page_config(page_title="صيانة الأجهزة - مرحلة الإسكان", page_icon="🖥", layout="wide")
+st.set_page_config(page_title="لوحة متابعة صيانة الأجهزة", page_icon="🖥", layout="wide")
 
 # ---------- Palette (matches the control-room identity) ----------
 NAVY = "#0F1E3D"
@@ -90,7 +90,7 @@ if "devices" not in st.session_state:
 df = st.session_state.devices
 
 # ---------- Header ----------
-st.markdown('<div class="banner"><h1>متابعة صيانة الأجهزة — مرحلة الإسكان</h1></div>', unsafe_allow_html=True)
+st.markdown('<div class="banner"><h1>متابعة صيانة الأجهزة</h1></div>', unsafe_allow_html=True)
 st.markdown('<div class="accent"></div>', unsafe_allow_html=True)
 
 # ---------- Hero + KPIs ----------
@@ -109,7 +109,7 @@ with col_hero:
     st.markdown(f"""
     <div class="hero" style="background:{NAVY_2}; border-top: 6px solid {hero_color};">
         <div class="pct">{pct}%</div>
-        <div class="lbl">نسبة إنجاز مرحلة الإسكان (أجهزة شغالة)</div>
+        <div class="lbl">نسبة الأجهزة الشغالة</div>
         <div style="margin-top:10px; font-weight:700;">{verdict}</div>
     </div>
     """, unsafe_allow_html=True)
